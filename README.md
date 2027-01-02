@@ -24,3 +24,10 @@ A machine learning project that predicts music preferences using a Decision Tree
 ## Learning Outcomes
 
 Understanding data preprocessing, model training, prediction and evaluation in machine learning.
+## Screenshots
+
+### Model Training and Prediction
+![Model Training](music%20code.png)
+
+### Decision Tree Visualization
+![Decision Tree](music%20output.png)
